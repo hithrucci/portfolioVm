@@ -1,0 +1,21 @@
+SKILLS에서 사용하는 이미지 경로 (소스에 연결 완료)
+
+DESIGN
+img/skills/photoshop.svg
+img/skills/illustrator.svg
+img/skills/figma.svg
+img/skills/premiere-pro.svg
+
+PUBLISHING
+img/skills/html.svg
+img/skills/css.svg
+img/skills/javascript.svg
+img/skills/jquery.svg
+img/skills/gsap.svg
+img/skills/git.svg
+img/skills/github.svg
+
+각 경로에 SVG 파일을 넣으면 툴 아이콘이 표시됩니다.
+이미지가 없을 때에는 이미지 대신 작은 약칭(Ps, Ai, JS 등)이 표시됩니다.
+파일명 또는 확장자를 바꾸려면 index.html의 skillToolIcon 안 img src를 바꾸세요.
+권장 아이콘 비율: 정사각형 / 투명 배경 / SVG 또는 PNG.

@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#111021" name="theme-color"/>
+<meta content="상품과 시장, 전략과 실행, 브랜드와 고객을 연결하는 이커머스 MD 조재상입니다." name="description"/>
+<title>조재상 | Portfolio Vm · E-Commerce MD</title>
+<link href="img/intro_logo.png" rel="icon" type="image/png"/>
+<link href="css/style.css" rel="stylesheet"/>
+<script defer="" src="script/gsap.min.js"></script>
+<script defer="" src="script/ScrollTrigger.min.js"></script>
+<script defer="" src="script/custom.js"></script>
+<script defer="" src="script/sky-stars.js"></script>
+<script defer="" src="script/master-orbits.js"></script>
+<script defer="" src="script/section-motion.js"></script>
+<script defer="" src="script/back-to-top.js"></script>
+<script defer="" src="script/smooth-scroll.js"></script>
+<script defer="" src="script/contact-form.js"></script>
+<script defer="" src="script/vm-skills.js"></script>
+</head>
+<body>
+<!-- HEADER -->
+<header aria-hidden="true" class="siteHeader revealContent" inert="">
+<div class="inner">
+<a aria-label="JO JAESANG. 첫화면으로 돌아가기" class="brand" href="#hero" id="brandHome">JO JAESANG<span class="brandDot">.</span></a>
+<button aria-controls="headerNavPanel" aria-expanded="false" aria-label="전체 메뉴 열기" class="navToggle" type="button">
+<span></span><span></span><span></span>
+</button>
+<div class="headerNavPanel" id="headerNavPanel">
+<nav aria-label="메인 메뉴" class="gnb">
+<a aria-current="location" class="navLink is-active" data-section-link="hero" href="#hero">INTRO</a>
+<a class="navLink" data-section-link="about" href="#about">ABOUT</a><div class="worksNav">
+<a aria-controls="worksSubmenu" aria-haspopup="true" class="navLink worksLink" data-section-link="works" href="#works">WORKS</a>
+<button aria-controls="worksSubmenu" aria-expanded="false" aria-label="WORKS 하위 메뉴 열기" class="worksSubmenuToggle" type="button">
+<svg aria-hidden="true" focusable="false" viewbox="0 0 16 16">
+<path d="m3.5 6 4.5 4.5L12.5 6"></path>
+</svg>
+</button>
+<div aria-label="WORKS 하위 항목" class="worksSubmenu" id="worksSubmenu"><a href="#works-interactive">판매 전략 및 실적</a><a href="#works-commerce">커머스 운영 전략</a><a href="#works-team">상품 기획 및 개발</a><a href="#works-design">콘텐츠 기획 및 웹디자인</a></div>
+</div>
+<a class="navLink" data-section-link="skills" href="#skills">SKILLS</a>
+<a class="navLink" data-section-link="experience" href="#experience">EXPERIENCE</a>
+
+<a class="navLink" data-section-link="contact" href="#contact">CONTACT</a>
+</nav>
+</div>
+</div>
+</header>
+<main>
+<!-- HERO -->
+<section aria-label="조재상 포트폴리오 인트로" data-state="loading" id="hero">
+<div class="intro">
+<div aria-hidden="true" class="logoWrap">
+<div class="logoHalo"></div>
+<svg class="logoScene" focusable="false" viewbox="0 0 500 500">
+<defs>
+<mask height="500" id="originalJ" maskunits="userSpaceOnUse" style="mask-type: alpha" width="500" x="0" y="0">
+<image height="500" href="img/j-logo.webp" width="500" x="0" y="0"/>
+</mask>
+<lineargradient id="logoFill" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0" stop-color="#dce0e8"></stop>
+<stop offset="0.5" stop-color="#adb3c6"></stop>
+<stop offset="1" stop-color="#737b96"></stop>
+</lineargradient>
+<lineargradient id="orbitGoldFront" x1="0%" x2="100%" y1="5%" y2="95%">
+<stop offset="0%" stop-color="#81796C"></stop>
+<stop offset="11%" stop-color="#B5A48A"></stop>
+<stop offset="20%" stop-color="#E7D8B7"></stop>
+<stop offset="28%" stop-color="#F9F3E5"></stop>
+<stop offset="34%" stop-color="#D1BC92"></stop>
+<stop offset="49%" stop-color="#A49375"></stop>
+<stop offset="59%" stop-color="#E7D8B7"></stop>
+<stop offset="65%" stop-color="#F9F3E5"></stop>
+<stop offset="72%" stop-color="#B5A48A"></stop>
+<stop offset="88%" stop-color="#E7D8B7"></stop>
+<stop offset="100%" stop-color="#81796C"></stop>
+</lineargradient>
+<lineargradient id="orbitGoldBack" x1="0%" x2="100%" y1="5%" y2="95%">
+<stop offset="0%" stop-color="#81796C"></stop>
+<stop offset="20%" stop-color="#A49375"></stop>
+<stop offset="37%" stop-color="#D1BC92"></stop>
+<stop offset="56%" stop-color="#918575"></stop>
+<stop offset="75%" stop-color="#C4B497"></stop>
+<stop offset="100%" stop-color="#81796C"></stop>
+</lineargradient>
+<lineargradient id="orbitGoldEdge" x1="0%" x2="100%" y1="10%" y2="90%">
+<stop offset="0%" stop-color="#A49375"></stop>
+<stop offset="22%" stop-color="#D1BC92"></stop>
+<stop offset="32%" stop-color="#F9F3E5"></stop>
+<stop offset="48%" stop-color="#B5A48A"></stop>
+<stop offset="67%" stop-color="#E7D8B7"></stop>
+<stop offset="85%" stop-color="#C4B497"></stop>
+<stop offset="100%" stop-color="#918575"></stop>
+</lineargradient>
+<g id="logoShape">
+<rect fill="url(#logoFill)" height="500" mask="url(#originalJ)" width="500"></rect>
+</g>
+</defs>
+<g aria-hidden="true" class="idleOuterOrbit" opacity="0">
+<path class="idleOuterOrbitPath" fill="none" stroke="url(#orbitGoldEdge)" stroke-opacity="0.52" stroke-width="1.2"></path>
+</g>
+<g class="orbitBack" opacity="0">
+<path class="orbitBand" fill="none" stroke="url(#orbitGoldBack)" stroke-opacity="0.74" stroke-width="11"></path>
+<path class="orbitEdge" fill="none" stroke="url(#orbitGoldEdge)" stroke-opacity="0.76" stroke-width="1.6"></path>
+</g>
+<g class="logoAssembly">
+<g class="logoLayer logoLayer3" opacity="0">
+<image height="500" href="img/intro_logo_bg3.png" width="500" x="0" y="0"/>
+</g>
+<g class="logoLayer logoLayer2" opacity="0">
+<image height="500" href="img/intro_logo_bg2.png" width="500" x="0" y="0"/>
+</g>
+<g class="pieces"></g>
+<use class="finishedLogo" href="#logoShape" opacity="0"></use>
+<image class="originalLogo" height="500" href="img/intro_logo.png" opacity="0" width="500" x="0" y="0"/>
+</g>
+<g class="orbitFront" opacity="0">
+<path class="orbitBand" fill="none" stroke="url(#orbitGoldFront)" stroke-opacity="0.96" stroke-width="11"></path>
+<path class="orbitEdge" fill="none" stroke="url(#orbitGoldEdge)" stroke-opacity="0.96" stroke-width="1.6"></path>
+</g>
+</svg>
+</div>
+<button aria-label="인트로 시작" class="startCue" type="button">
+<span aria-hidden="true" class="mouseIcon"><span></span></span>
+<span aria-hidden="true" class="tapIcon">
+<svg fill="none" viewbox="0 0 48 58">
+<circle class="tapRipple" cx="23" cy="15" r="11"></circle>
+<path d="M18 34V16a5 5 0 0 1 10 0v14l3-1a4 4 0 0 1 5 3l1 1a4 4 0 0 1 6 4v6c0 8-6 13-14 13-5 0-9-2-12-6L9 40a4 4 0 0 1 6-5l3 3"></path>
+</svg>
+</span>
+<span class="cueLabel cueDesktop">SCROLL DOWN</span>
+<span class="cueLabel cueTouch">TAP TO CONNECT</span>
+</button>
+<div class="inner">
+<div aria-hidden="true" class="contentWrap revealContent" inert="">
+<h1 class="title" id="introTitle" tabindex="-1">
+<span class="sr-only">I Connect. Product &amp; Market, Strategy &amp; Execution, Brand &amp; Customer.</span>
+<span aria-hidden="true" class="titleTop">I Connect</span>
+<span aria-hidden="true" class="carousel">
+<span class="phrase is-active">Product <em>&amp;</em> Market<span class="period">.</span></span>
+<span class="phrase">Strategy <em>&amp;</em> Execution<span class="period">.</span></span>
+<span class="phrase">Brand <em>&amp;</em> Customer<span class="period">.</span></span>
+</span>
+</h1>
+<div class="carouselControls">
+<div aria-hidden="true" class="phraseProgress">
+<span class="is-active"></span><span></span><span></span>
+</div>
+</div>
+<p class="description">상품과 시장, 전략과 실행,<br class="desktopBreak"/>브랜드와 고객을 연결하는<br/>이커머스 MD, <strong>조재상</strong>입니다.</p>
+<div class="introQuickLinks"><a class="introQuickPrimary" data-vm-jump="works" href="#works">프로젝트 보기 <span aria-hidden="true">↗</span></a><a data-vm-jump="experience" href="#experience">경력 보기 <span aria-hidden="true">↗</span></a></div></div>
+<div aria-hidden="true" class="introBottom revealContent" inert="">
+<span class="signature">EVERY CONNECTION BEGINS WITH A LITTLE CURIOSITY.</span>
+</div>
+</div>
+<p class="sr-only" id="introStatus" role="status"></p>
+<noscript><p class="noScript">상품과 시장, 전략과 실행, 브랜드와 고객을 연결하는 이커머스 MD 조재상입니다.</p></noscript>
+</div>
+</section>
+<div aria-hidden="true" class="skyOrbitMaster">
+<svg focusable="false" id="skyOrbitMasterSvg" xmlns="http://www.w3.org/2000/svg"></svg>
+</div>
+<!-- ABOUT -->
+<section aria-labelledby="aboutTitle" class="aboutSection" id="about">
+<div class="inner">
+<div class="sectionTitle">
+<h2 id="aboutTitle">About me</h2>
+</div>
+<div class="content aboutLayout">
+<div class="aboutVisual">
+<div class="aboutPortraitScene">
+<div aria-hidden="true" class="aboutPlanetHalo"></div>
+<div aria-hidden="true" class="aboutOrbit"></div>
+<div aria-hidden="true" class="aboutPortraitCircle"></div>
+<img alt="회색 재킷을 입고 앉아 있는 조재상 프로필 사진" class="aboutPortrait" decoding="async" height="743" loading="lazy" src="img/profile-portrait.png" width="610"/>
+</div>
+<div aria-labelledby="aboutProfileHeading" class="aboutProfile glassOrbitCard">
+<svg aria-hidden="true" class="glassCardOrbit glassCardOrbit--top" focusable="false" viewbox="0 0 300 180">
+<path class="cardOrbitEmphasis" d="M -32 63 C 3 76 45 80 85 64 C 129 47 164 13 197 -24"></path>
+<circle class="cardOrbitDot" cx="85" cy="64" r="2.5"></circle>
+<path class="cardOrbitFine" d="M -29 109 C 49 127 126 83 175 62 C 219 42 254 12 285 -17"></path>
+<path class="cardOrbitDotted" d="M -30 135 C 35 131 111 143 172 164 C 200 174 224 190 251 213"></path>
+</svg>
+<svg aria-hidden="true" class="glassCardOrbit glassCardOrbit--bottom" focusable="false" viewbox="0 0 320 230">
+<path class="cardOrbitEmphasis" d="M 139 250 C 160 198 197 157 237 139 C 274 121 308 112 352 116"></path>
+<circle class="cardOrbitDot" cx="237" cy="139" r="2.5"></circle>
+<path class="cardOrbitFine" d="M 58 251 C 132 183 212 131 354 83"></path>
+<path class="cardOrbitDotted" d="M 7 248 C 99 151 221 98 355 41"></path>
+</svg>
+<div class="aboutProfileTitle">
+<h4 id="aboutProfileHeading">프로필</h4>
+<span aria-hidden="true"> </span>
+</div>
+<dl class="aboutProfileInfo">
+<div class="aboutProfileItem">
+<dt>
+<svg aria-hidden="true" viewbox="0 0 24 24">
+<circle cx="12" cy="7" r="3.7"></circle>
+<path d="M4.3 20v-2.1a7.7 7.7 0 0 1 15.4 0V20"></path>
+</svg>
+<span> 이름 </span>
+</dt>
+<dd>조재상</dd>
+</div>
+<div class="aboutProfileItem">
+<dt>
+<svg aria-hidden="true" viewbox="0 0 24 24">
+<path d="M7.2 3.4 4.3 5a2 2 0 0 0-.9 2.2 20.3 20.3 0 0 0 13.4 13.4 2 2 0 0 0 2.2-.9l1.6-2.9-5-3.2-2.3 2.3a15 15 0 0 1-5.2-5.2l2.3-2.3-3.2-5Z"></path>
+</svg>
+<span> 연락처 </span>
+</dt>
+<dd>010-9973-9500</dd>
+</div>
+<div class="aboutProfileItem">
+<dt>
+<svg aria-hidden="true" viewbox="0 0 24 24">
+<rect height="13.4" rx="2" width="18.4" x="2.8" y="5.3"></rect>
+<path d="m3.8 7.3 8.2 6.2 8.2-6.2"></path>
+</svg>
+<span> 이메일 </span>
+</dt>
+<dd>hith1989@gmail.com</dd>
+</div>
+</dl>
+</div>
+</div>
+<div class="aboutContent">
+<div class="aboutLead">
+<h3>상품의 가능성을 발견하고, 시장에서 실현합니다.</h3>
+<p>상품 기획부터 판매 전략, 사업 운영, 디지털 실행까지.</p>
+</div>
+<div aria-hidden="true" class="aboutRule"></div>
+<div class="aboutDescription"><p>2018년부터 이커머스 현장에서 상품과 판매채널을 운영해 왔습니다. 소규모 기업에서 사업 전반의 실무를 책임지고, 분업화된 조직에서는 핵심 매출 채널의 영업과 판매 전략을 담당했습니다.</p><p>이후 자체 브랜드를 공동 창업하여 제품 사양과 제조사 선정, OEM 원가 협상, 인증, 크라우드펀딩과 유통까지 경험했습니다. 현재는 디자인과 웹퍼블리싱 역량을 더해 상품의 가치를 고객에게 전달하는 과정까지 직접 설계할 수 있습니다.</p></div>
+</div>
+<div aria-label="핵심 역량" class="vmAboutFacts">
+<div class="vmAboutFact">
+<span class="vmFactLabel">이커머스 경력</span>
+<strong><span aria-hidden="true" data-years-count="">8</span><span class="vmFactSr">8</span> Years</strong>
+<span class="vmFactDescription">2018년부터 이어온 이커머스 실무 경력</span>
+</div>
+<div class="vmAboutFact">
+<span class="vmFactLabel">커머스 운영</span>
+<strong>End-to-End</strong>
+<span class="vmFactDescription">상품 기획부터 판매·물류까지 이커머스 전 과정의 실무 경험</span>
+</div>
+<div class="vmAboutFact">
+<span class="vmFactLabel">브랜드 개발</span>
+<strong>0 to 1</strong>
+<span class="vmFactDescription">아이디어에서 시작해 상품과 브랜드를 만들어낸 경험</span>
+</div>
+<div class="vmAboutFact">
+<span class="vmFactLabel">디자인 역량</span>
+<strong>MD × Design</strong>
+<span class="vmFactDescription">상품의 가치를 기획하고 시각적인 콘텐츠로 직접 구현</span>
+</div>
+</div>
+</div>
+</div>
+</section><section aria-labelledby="worksTitle" class="sectionStage worksSection" id="works">
+<div class="worksRevealStage" id="works-overview">
+<div aria-hidden="true" class="worksRevealBlack"></div>
+<div aria-hidden="true" class="worksEclipse">
+<svg class="worksEclipseSvg" focusable="false" role="presentation" viewbox="0 0 360 360">
+<ellipse class="worksEclipseRing worksEclipseRing--a" cx="180" cy="180" rx="163" ry="62"></ellipse>
+<ellipse class="worksEclipseRing worksEclipseRing--b" cx="180" cy="180" rx="149" ry="85"></ellipse>
+<circle class="worksEclipseDot" cx="325" cy="111" r="3"></circle>
+</svg>
+</div>
+<div class="inner worksGallery">
+<div class="sectionTitle">
+<h2 id="worksTitle">WORKS</h2>
+</div>
+</div>
+</div>
+<div class="inner worksChapters">
+<!-- WORKS / INTERACTIVE -->
+<section aria-labelledby="works-interactive-title" class="worksChapter worksChapter--web" id="works-interactive">
+<div aria-label="판매 전략 및 실적 프로젝트" class="worksFirstScroll" role="region" tabindex="0"><div class="worksChapterHeading">
+<span aria-hidden="true" class="worksChapterNumber">01<svg aria-hidden="true" class="worksNumberTrace" focusable="false" preserveaspectratio="xMinYMid meet" viewbox="0 -170 1206 950">
+<g transform="translate(0 701) scale(1 -1)">
+<path class="worksNumberStroke" d="M42 284Q42 381 65.5 458.5Q89 536 133.5 590.0Q178 644 242.5 672.5Q307 701 390 701Q471 701 535.5 672.5Q600 644 645.0 590.0Q690 536 714.0 458.5Q738 381 738 284Q738 186 715.5 108.5Q693 31 648.5 -23.0Q604 -77 539.0 -106.0Q474 -135 390 -135Q307 -135 242.5 -106.0Q178 -77 133.5 -23.0Q89 31 65.5 108.5Q42 186 42 284ZM250 284Q250 217 261.5 170.0Q273 123 292.5 93.5Q312 64 337.0 50.5Q362 37 390 37Q419 37 444.5 50.5Q470 64 489.5 93.5Q509 123 520.0 170.0Q531 217 531 284Q531 350 520.0 397.0Q509 444 489.5 473.0Q470 502 444.5 515.5Q419 529 390 529Q362 529 337.0 515.5Q312 502 292.5 473.0Q273 444 261.5 397.0Q250 350 250 284Z" transform="translate(0 0)"></path>
+<path class="worksNumberStroke" d="M20 682H348V-115H140V510H20Z" transform="translate(788 0)"></path>
+</g></svg></span>
+<div class="worksChapterIdentity">
+<h3 id="works-interactive-title">판매 전략 및 실적</h3>
+<p>판매채널 개척, 행사 기획, 고객 관리와 실제 판매 성과를 담은 사례.</p>
+</div>
+</div>
+
+<div class="worksProjectsGrid"><article class="worksProject" id="work-talkdeal">
+<div class="worksProjectMedia"><a aria-label="카카오 톡딜 사례 보고서 열기" class="worksProjectVisual" href="Kakao_Talk_Deal_Sales_Case_Study.pdf" rel="noopener noreferrer" target="_blank"><img alt="카카오톡스토어 판매 성과 — 실제 판매자센터 자료 및 회차별 그래프" decoding="async" loading="lazy" src="img/works/vm-talkdeal.webp"/><span aria-hidden="true" class="worksVisualArrow">↗</span></a></div>
+<div class="worksProjectCopy"><div class="worksProjectEyebrow"><span>01 / 01</span><span>채널 영업</span></div>
+<h4>카카오톡스토어 판매 성과</h4><p class="worksProjectSummary">담당 MD와 직접 협의해 후속 행사를 확보하고 6회 톡딜에서 구매결정 상품 5,375개, 정산기준금액 85,276,100원을 기록했습니다.</p>
+<ul aria-label="주요 역량" class="worksProjectTags"><li>채널 개척</li><li>행사 가격</li><li>재고 대응</li><li>CRM</li></ul>
+<details class="worksProjectDetails"><summary>상세 업무 보기 <span aria-hidden="true">+</span></summary><p>기존 실적과 와디즈 성과를 활용해 후속 행사를 제안하고, 첫 행사 재고 부족에 대응했습니다. 채널 메시지 발송 완료 기록은 4,052건입니다. 톡딜 구매결정 집계와 별도로, 판매자센터 상품별 주문-취소금액은 89,886,000원(5,586개)입니다. 기간 내 일반 주문도 포함하는 별도 지표이며 최종 정산액·순이익은 아닙니다.</p></details>
+<div class="worksProjectActions"><a class="worksAction" href="Kakao_Talk_Deal_Sales_Case_Study.pdf" rel="noopener noreferrer" target="_blank">사례 보고서 <span aria-hidden="true">↗</span></a><a class="worksAction worksAction--quiet" download="" href="Kakao_Talk_Deal_Sales_Evidence.xlsx">판매 실적 집계자료 <span aria-hidden="true">↓</span></a></div>
+</div>
+</article>
+<article class="worksProject" id="work-wadiz">
+<div class="worksProjectMedia"><a aria-label="와디즈 펀딩 사례 보고서 열기" class="worksProjectVisual" href="Wadiz_Crowdfunding_Sales_Case_Study.pdf" rel="noopener noreferrer" target="_blank"><img alt="와디즈 펀딩 운영 사례 — 실제 메이커센터 자료 및 회차별 그래프" decoding="async" loading="lazy" src="img/works/vm-wadiz.webp"/><span aria-hidden="true" class="worksVisualArrow">↗</span></a></div>
+<div class="worksProjectCopy"><div class="worksProjectEyebrow"><span>01 / 02</span><span>크라우드펀딩</span></div>
+<h4>와디즈 펀딩 운영 사례</h4><p class="worksProjectSummary">퀵셀패드 출시, 앵콜 펀딩, PRO 출시까지 3개 프로젝트를 운영해 누적 결제액 18,354,700원을 기록했습니다.</p>
+<ul aria-label="주요 역량" class="worksProjectTags"><li>출시 전략</li><li>리워드 설계</li><li>프로모션</li><li>고객 소통</li></ul>
+<details class="worksProjectDetails"><summary>상세 업무 보기 <span aria-hidden="true">+</span></summary><p>가격과 리워드 구성, 행사 운영, 메이커 소식 작성, 입고·발송 안내를 담당했습니다. 3회 모두 목표를 달성했습니다. 금액은 메이커센터 누적 결제액이며 정산액이나 순이익이 아닙니다.</p></details>
+<div class="worksProjectActions"><a class="worksAction" href="Wadiz_Crowdfunding_Sales_Case_Study.pdf" rel="noopener noreferrer" target="_blank">사례 보고서 <span aria-hidden="true">↗</span></a><a class="worksAction worksAction--quiet" href="https://www.wadiz.io/web/campaign/detail/103014" rel="noopener noreferrer" target="_blank">1차 펀딩 <span aria-hidden="true">↗</span></a><a class="worksAction worksAction--quiet" href="https://www.wadiz.io/web/campaign/detail/110823" rel="noopener noreferrer" target="_blank">2차 펀딩 <span aria-hidden="true">↗</span></a><a class="worksAction worksAction--quiet" href="https://www.wadiz.io/web/campaign/detail/85700" rel="noopener noreferrer" target="_blank">3차 펀딩(PRO) <span aria-hidden="true">↗</span></a></div>
+</div>
+</article>
+
+</div></div>
+</section>
+<!-- WORKS / COMMERCE -->
+<section aria-labelledby="works-commerce-title" class="worksChapter worksChapter--brand" id="works-commerce">
+<div class="worksChapterHeading">
+<span aria-hidden="true" class="worksChapterNumber">02<svg aria-hidden="true" class="worksNumberTrace" focusable="false" preserveaspectratio="xMinYMid meet" viewbox="0 -170 1517 950">
+<g transform="translate(0 701) scale(1 -1)">
+<path class="worksNumberStroke" d="M42 284Q42 381 65.5 458.5Q89 536 133.5 590.0Q178 644 242.5 672.5Q307 701 390 701Q471 701 535.5 672.5Q600 644 645.0 590.0Q690 536 714.0 458.5Q738 381 738 284Q738 186 715.5 108.5Q693 31 648.5 -23.0Q604 -77 539.0 -106.0Q474 -135 390 -135Q307 -135 242.5 -106.0Q178 -77 133.5 -23.0Q89 31 65.5 108.5Q42 186 42 284ZM250 284Q250 217 261.5 170.0Q273 123 292.5 93.5Q312 64 337.0 50.5Q362 37 390 37Q419 37 444.5 50.5Q470 64 489.5 93.5Q509 123 520.0 170.0Q531 217 531 284Q531 350 520.0 397.0Q509 444 489.5 473.0Q470 502 444.5 515.5Q419 529 390 529Q362 529 337.0 515.5Q312 502 292.5 473.0Q273 444 261.5 397.0Q250 350 250 284Z" transform="translate(0 0)"></path>
+<path class="worksNumberStroke" d="M306 218Q374 272 411.5 326.5Q449 381 449 429Q449 445 444.5 462.5Q440 480 429.5 494.5Q419 509 401.0 518.0Q383 527 356 527Q245 527 196 394L37 477Q53 531 85.0 573.0Q117 615 160.5 643.5Q204 672 257.5 686.0Q311 700 370 699Q432 698 485.5 678.0Q539 658 578.0 622.0Q617 586 639.0 535.5Q661 485 659 424Q657 380 641.5 340.5Q626 301 601.0 264.5Q576 228 543.0 194.5Q510 161 473 131L381 56H690V-115H59V19Z" transform="translate(788 0)"></path>
+</g></svg></span>
+<div class="worksChapterIdentity">
+<h3 id="works-commerce-title">커머스 운영 전략</h3>
+<p>데이터 기반 운영 전략, 수입원가 산출, 반복 업무를 체계화한 관리 도구.</p>
+</div>
+</div>
+
+<div class="worksProjectsGrid">
+<article class="worksProject" id="work-westfrom">
+<div class="worksProjectMedia"><a aria-label="웨스트프롬 채널 운영 전략 사례 보고서 열기" class="worksProjectVisual" href="Westfrom_Channel_Operation_Planning_Case_Study.pdf" rel="noopener noreferrer" target="_blank"><img alt="웨스트프롬 운영계획 사례 보고서 표지" class="vmReportPreview" decoding="async" loading="lazy" src="img/works/vm-west.webp"/><span aria-hidden="true" class="worksVisualArrow">↗</span></a></div>
+<div class="worksProjectCopy"><div class="worksProjectEyebrow"><span>02 / 01</span><span>운영계획</span></div>
+<h4>웨스트프롬 채널 운영 전략</h4><p class="worksProjectSummary">3일의 작성 기한 내 기존 판매 데이터를 분석하고, 6개 채널의 목표와 운영계획 및 10개 행사 상품 구성안을 수립했습니다.</p>
+<ul aria-label="주요 역량" class="worksProjectTags"><li>매출 분석</li><li>목표 설정</li><li>상품코드 정비</li><li>행사 기획</li></ul>
+<details class="worksProjectDetails"><summary>상세 업무 보기 <span aria-hidden="true">+</span></summary><p>리뷰와 옵션 추가금액 제한을 고려해 상품코드를 정비했습니다. 스마트스토어를 우선 개선 대상으로 선정하고 원쁠딜 상품 구성과 수익성을 검토해 제안했습니다. 원쁠딜은 미선정되었으며 본 사례는 달성 실적이 아닌 계획 수립 및 실제 정비 업무를 보여줍니다. 회사 자료의 공개 가능 범위 확인이 필요합니다.</p></details>
+<div class="worksProjectActions"><a class="worksAction" href="Westfrom_Channel_Operation_Planning_Case_Study.pdf" rel="noopener noreferrer" target="_blank">사례 보고서 <span aria-hidden="true">↗</span></a></div>
+</div>
+</article>
+<article class="worksProject" id="work-landed-cost">
+<div class="worksProjectMedia"><a aria-label="수입원가 계산기 사례 보고서 열기" class="worksProjectVisual" href="Landed_Cost_Calculator_Case_Study.pdf" rel="noopener noreferrer" target="_blank"><img alt="수입원가 보고서의 공통 물류비 배분 비교" class="vmReportPreview" decoding="async" loading="lazy" src="img/works/vm-landed.webp"/><span aria-hidden="true" class="worksVisualArrow">↗</span></a></div>
+<div class="worksProjectCopy"><div class="worksProjectEyebrow"><span>02 / 02</span><span>실무 원본 · 개선판</span></div>
+<h4>수입원가 계산기</h4><p class="worksProjectSummary">물류 청구서를 분석해 직접 만든 원가계산서를 개선했습니다. 발주 조건별 입고원가, 공통 비용 배분, 예상·실제 비용 차이를 검토할 수 있습니다.</p>
+<ul aria-label="주요 역량" class="worksProjectTags"><li>수입원가</li><li>물류비 배분</li><li>발주 의사결정</li><li>Excel · 웹</li></ul>
+<details class="worksProjectDetails"><summary>상세 업무 보기 <span aria-hidden="true">+</span></summary><p>원본은 실제 발주에 활용했던 Excel입니다. 개선판은 복수 SKU, 비용별 배분 기준, 부가세와 필요자금 분리, 예상 수익성 계산을 지원합니다. 공개용 도구에는 가상 데이터를 사용했으며 전문 통관 시스템이 아닌 의사결정 시뮬레이터입니다.</p></details>
+<div class="worksProjectActions"><a class="worksAction" href="Landed_Cost_Calculator_Case_Study.pdf" rel="noopener noreferrer" target="_blank">사례 보고서 <span aria-hidden="true">↗</span></a><a class="worksAction worksAction--quiet" download="" href="Landed_Cost_Calculator.xlsx">Excel 다운로드 <span aria-hidden="true">↓</span></a><a class="worksAction worksAction--quiet" href="Landed_Cost_Calculator.html" rel="noopener noreferrer" target="_blank">웹 계산기 실행 <span aria-hidden="true">↗</span></a></div>
+</div>
+</article>
+<article class="worksProject" id="work-ofion-management">
+<div class="worksProjectMedia"><a aria-label="오피온 운영 관리 시스템 사례 보고서 열기" class="worksProjectVisual" href="OFION_Commerce_Management_Case_Study.pdf" rel="noopener noreferrer" target="_blank"><img alt="오피온 운영 관리 시스템 개선 사례 보고서" class="vmReportPreview" decoding="async" loading="lazy" src="img/works/vm-ofion.webp"/><span aria-hidden="true" class="worksVisualArrow">↗</span></a></div>
+<div class="worksProjectCopy"><div class="worksProjectEyebrow"><span>02 / 03</span><span>실무 양식 기반 · 개선판</span></div>
+<h4>오피온 운영 관리 시스템</h4><p class="worksProjectSummary">상품코드·가격·마진·입출고·행사 일정을 관리하던 실무 양식을 개선해 Excel과 웹 관리 도구로 구현했습니다.</p>
+<ul aria-label="주요 역량" class="worksProjectTags"><li>상품코드</li><li>가격 검수</li><li>재고 · 출고</li><li>일정 관리</li></ul>
+<details class="worksProjectDetails"><summary>상세 업무 보기 <span aria-hidden="true">+</span></summary><p>웨스트프롬에서 경험한 양식을 오피온 업무 규모에 맞게 재구성했습니다. 개선판은 날짜별 입출고 원장, 월별 자동 집계, SKU별 발주 기준, 수수료 구간별 가격 시뮬레이션과 수동 입력한 노출가격 검수를 지원합니다. 실제 판매채널 자동 연동은 없으며 가상 데이터를 사용한 데모입니다.</p></details>
+<div class="worksProjectActions"><a class="worksAction" href="OFION_Commerce_Management_Case_Study.pdf" rel="noopener noreferrer" target="_blank">사례 보고서 <span aria-hidden="true">↗</span></a><a class="worksAction worksAction--quiet" download="" href="OFION_Commerce_Management.xlsx">Excel 다운로드 <span aria-hidden="true">↓</span></a><a class="worksAction worksAction--quiet" href="OFION_Commerce_Management.html" rel="noopener noreferrer" target="_blank">웹 관리 도구 실행 <span aria-hidden="true">↗</span></a></div>
+</div>
+</article>
+</div></section>
+<!-- WORKS / TEAM -->
+<section aria-labelledby="works-team-title" class="worksChapter worksChapter--brand" id="works-team">
+<div class="worksChapterHeading">
+<span aria-hidden="true" class="worksChapterNumber">03<svg aria-hidden="true" class="worksNumberTrace" focusable="false" preserveaspectratio="xMinYMid meet" viewbox="0 -170 1532 950">
+<g transform="translate(0 701) scale(1 -1)">
+<path class="worksNumberStroke" d="M42 284Q42 381 65.5 458.5Q89 536 133.5 590.0Q178 644 242.5 672.5Q307 701 390 701Q471 701 535.5 672.5Q600 644 645.0 590.0Q690 536 714.0 458.5Q738 381 738 284Q738 186 715.5 108.5Q693 31 648.5 -23.0Q604 -77 539.0 -106.0Q474 -135 390 -135Q307 -135 242.5 -106.0Q178 -77 133.5 -23.0Q89 31 65.5 108.5Q42 186 42 284ZM250 284Q250 217 261.5 170.0Q273 123 292.5 93.5Q312 64 337.0 50.5Q362 37 390 37Q419 37 444.5 50.5Q470 64 489.5 93.5Q509 123 520.0 170.0Q531 217 531 284Q531 350 520.0 397.0Q509 444 489.5 473.0Q470 502 444.5 515.5Q419 529 390 529Q362 529 337.0 515.5Q312 502 292.5 473.0Q273 444 261.5 397.0Q250 350 250 284Z" transform="translate(0 0)"></path>
+<path class="worksNumberStroke" d="M55 511Q71 557 102.0 592.5Q133 628 174.5 652.0Q216 676 263.5 688.5Q311 701 360 701Q423 701 480.0 683.5Q537 666 579.5 634.0Q622 602 647.0 557.5Q672 513 672 459Q672 432 665.0 406.0Q658 380 643.5 357.5Q629 335 607.0 318.5Q585 302 555 294Q585 287 610.0 271.5Q635 256 654.0 233.5Q673 211 683.5 182.5Q694 154 694 122Q694 60 667.0 12.0Q640 -36 594.5 -68.5Q549 -101 488.0 -118.0Q427 -135 359 -135Q312 -135 263.5 -125.0Q215 -115 171.5 -93.0Q128 -71 92.5 -36.0Q57 -1 38 49L212 129Q227 84 266.5 60.5Q306 37 355 37Q379 37 402.0 41.5Q425 46 444.0 56.0Q463 66 474.5 82.0Q486 98 486 121Q486 148 473.0 165.5Q460 183 440.0 193.5Q420 204 394.5 208.0Q369 212 345 212H264V364H345Q365 364 386.0 367.5Q407 371 424.5 380.5Q442 390 453.0 406.0Q464 422 464 447Q464 468 454.5 483.5Q445 499 429.0 509.0Q413 519 392.5 524.0Q372 529 351 529Q309 529 274.0 504.0Q239 479 221 436Z" transform="translate(788 0)"></path>
+</g></svg></span>
+<div class="worksChapterIdentity">
+<h3 id="works-team-title">상품 기획 및 개발</h3>
+<p>아이디어 발굴부터 상품화, 제조 협의 및 인증에 이르는 실제 상품 개발 사례.</p>
+</div>
+</div>
+
+<div class="worksProjectsGrid"><article class="worksProject" id="work-quixcelpad"><div class="worksProjectMedia"><a aria-label="QUIXCELPAD 상품 개발 사례 보고서 열기" class="worksProjectVisual" href="Quixcelpad_Product_Development_Case_Study.pdf" rel="noopener noreferrer" target="_blank"><img alt="QUIXCELPAD 실제 상품 대표 이미지" decoding="async" loading="lazy" src="img/works/quixcelpad-original.jpg"/><span aria-hidden="true" class="worksVisualArrow">↗</span></a></div><div class="worksProjectCopy"><div class="worksProjectEyebrow"><span>03 / 01</span><span>신규 상품 개발</span></div><h4>QUIXCELPAD</h4><p class="worksProjectSummary">기존 엑셀 마우스패드에서 상품의 가능성을 발견하고, 장패드 기반의 단축키 콘텐츠를 기획해 독자적인 브랜드 상품으로 발전시켰습니다.</p><ul aria-label="주요 역량" class="worksProjectTags"><li>상품 기획</li><li>제조사 발굴</li><li>브랜드 개발</li><li>가격 산정</li></ul><details class="worksProjectDetails"><summary>상세 업무 보기 <span aria-hidden="true">+</span></summary><p>아이템 발굴, 디자인 방향, 제조사 선정, 수입원가 및 판매가 결정을 주도했습니다. 실무자 인터뷰와 정보 구성, 샘플 검수는 공동 진행했으며 그래픽 구현은 공동 창업자가 담당했습니다.</p></details><div class="worksProjectActions"><a class="worksAction" href="Quixcelpad_Product_Development_Case_Study.pdf" rel="noopener noreferrer" target="_blank">사례 보고서 <span aria-hidden="true">↗</span></a></div></div></article><article class="worksProject" id="work-quickxelpad"><div class="worksProjectMedia"><a aria-label="QUIXCELPAD PRO 상품 개발 사례 보고서 열기" class="worksProjectVisual" href="Quixcelpad_PRO_Product_Development_Case_Study.pdf" rel="noopener noreferrer" target="_blank"><img alt="QUIXCELPAD PRO 실제 상품 대표 이미지" decoding="async" loading="lazy" src="img/works/p1product_1.png"/><span aria-hidden="true" class="worksVisualArrow">↗</span></a></div><div class="worksProjectCopy"><div class="worksProjectEyebrow"><span>03 / 02</span><span>상품 고도화</span></div><h4>QUIXCELPAD PRO</h4><p class="worksProjectSummary">기존 상품에 최대 15W 무선충전 기능을 결합하고 4mm 두께로 개선했습니다. 제조사 협의, 반복적인 전자파 시험 및 적합등록, 발주·수입 관리를 수행했습니다.</p><ul aria-label="주요 역량" class="worksProjectTags"><li>사양 설계</li><li>OEM</li><li>KC 인증</li><li>발주 계획</li></ul><details class="worksProjectDetails"><summary>상세 업무 보기 <span aria-hidden="true">+</span></summary><p>제품 사양과 디자인 방향을 주도하고 제조사 및 인증 대행업체와 협의했습니다. 기존 판매 데이터를 바탕으로 옵션별 발주 구성을 결정했습니다. 상세페이지 재기획 및 디자인은 별도 콘텐츠 프로젝트에서 확인할 수 있습니다.</p></details><div class="worksProjectActions"><a class="worksAction" href="Quixcelpad_PRO_Product_Development_Case_Study.pdf" rel="noopener noreferrer" target="_blank">사례 보고서 <span aria-hidden="true">↗</span></a></div></div></article></div></section><section aria-labelledby="works-design-title" class="worksChapter worksChapter--brand" id="works-design">
+<div class="worksChapterHeading">
+<span aria-hidden="true" class="worksChapterNumber">04<svg aria-hidden="true" class="worksNumberTrace" focusable="false" preserveaspectratio="xMinYMid meet" viewbox="0 -170 1560 950">
+<g transform="translate(0 701) scale(1 -1)">
+<path class="worksNumberStroke" d="M42 284Q42 381 65.5 458.5Q89 536 133.5 590.0Q178 644 242.5 672.5Q307 701 390 701Q471 701 535.5 672.5Q600 644 645.0 590.0Q690 536 714.0 458.5Q738 381 738 284Q738 186 715.5 108.5Q693 31 648.5 -23.0Q604 -77 539.0 -106.0Q474 -135 390 -135Q307 -135 242.5 -106.0Q178 -77 133.5 -23.0Q89 31 65.5 108.5Q42 186 42 284ZM250 284Q250 217 261.5 170.0Q273 123 292.5 93.5Q312 64 337.0 50.5Q362 37 390 37Q419 37 444.5 50.5Q470 64 489.5 93.5Q509 123 520.0 170.0Q531 217 531 284Q531 350 520.0 397.0Q509 444 489.5 473.0Q470 502 444.5 515.5Q419 529 390 529Q362 529 337.0 515.5Q312 502 292.5 473.0Q273 444 261.5 397.0Q250 350 250 284Z" transform="translate(0 0)"></path>
+<path class="worksNumberStroke" d="M 430 682 H 635 V 188 H 745 V 20 H 635 V -115 H 430 V 20 H 20 V 188 Z M 430 435 L 240 188 H 430 Z" transform="translate(788 0)"></path>
+</g></svg></span>
+<div class="worksChapterIdentity">
+<h3 id="works-design-title">콘텐츠 기획 및 웹디자인</h3>
+<p>상품의 핵심 가치를 소비자에게 전달하는 콘텐츠 기획 및 상세페이지 디자인.</p>
+</div>
+</div>
+<div class="worksProjectsGrid"><article class="worksProject" id="work-quixcelpad-design"><div class="worksProjectMedia"><a aria-label="퀵셀패드 PRO 상세페이지 열기" class="worksProjectVisual" href="OFQX-P01.html" rel="noopener noreferrer" target="_blank"><img alt="실제 퀵셀패드 PRO 상세페이지를 합성한 편집환경 콘셉트 이미지" decoding="async" loading="lazy" src="img/works/vm-qx-design.webp"/><span aria-hidden="true" class="worksVisualArrow">↗</span></a></div><div class="worksProjectCopy"><div class="worksProjectEyebrow"><span>04 / 01</span><span>상세페이지 제작</span></div><h4>QUIXCELPAD PRO 웹디자인</h4><p class="worksProjectSummary">상품의 기능과 타깃을 분석하고, 핵심 소구점부터 콘텐츠 흐름과 스토리보드, 상세페이지 디자인까지 직접 구현했습니다.</p><ul aria-label="주요 역량" class="worksProjectTags"><li>콘텐츠 기획</li><li>스토리보드</li><li>상세페이지 디자인</li></ul><details class="worksProjectDetails"><summary>상세 업무 보기 <span aria-hidden="true">+</span></summary><p>실제 개발 상품을 바탕으로 출시 이후 포트폴리오용 상세페이지를 직접 재기획·제작했습니다. 썸네일은 실제 상세페이지를 편집환경 콘셉트에 합성한 이미지이며 실제 편집 화면은 아닙니다.</p></details><div class="worksProjectActions"><a class="worksAction" href="OFQX-P01.html" rel="noopener noreferrer" target="_blank">상세페이지 <span aria-hidden="true">↗</span></a><a class="worksAction worksAction--quiet" href="product_planning.pdf" rel="noopener noreferrer" target="_blank">상품기획서 <span aria-hidden="true">↗</span></a><a class="worksAction worksAction--quiet" href="story_board.pdf" rel="noopener noreferrer" target="_blank">스토리보드 <span aria-hidden="true">↗</span></a></div></div></article></div></section>
+</div>
+<div aria-hidden="true" class="worksExit">
+<svg focusable="false" preserveaspectratio="none" viewbox="0 0 1440 240">
+<path d="M0 0 H1440 V30 C1150 151 944 224 720 224 C496 224 290 151 0 30 Z"></path>
+</svg>
+</div>
+</section>
+<!-- SKILLS -->
+<section aria-labelledby="skillsTitle" class="skillsSection" id="skills">
+<div class="inner">
+<div class="sectionTitle">
+<h2 id="skillsTitle">SKILLS</h2>
+</div>
+<div class="content skillsContent">
+<div class="skillsOverview">
+<div aria-labelledby="competenciesHeading" class="skillsCapabilities">
+<div class="skillsBlockHeading"><h3 id="competenciesHeading">핵심 역량</h3><span aria-hidden="true"></span></div>
+<ul class="skillsCapabilityList"><li>상품 기획 · 시장 및 경쟁 상품 분석 · OEM 사양 설계</li><li>판매가·행사가 산정 · 제조 원가 및 채널 수수료 협상</li><li>오픈마켓 · 종합몰 · 로켓배송 · 광고 및 프로모션 운영</li><li>크라우드펀딩 · 브랜드 운영 · 재고·물류·CS 관리</li><li>상세페이지 기획 · 디자인 · 웹퍼블리싱 및 AI 활용</li></ul>
+</div>
+<article aria-labelledby="toolsHeading" class="skillsTools glassOrbitCard">
+<svg aria-hidden="true" class="glassCardOrbit glassCardOrbit--top" focusable="false" viewbox="0 0 300 180">
+<path class="cardOrbitEmphasis" d="M -32 63 C 3 76 45 80 85 64 C 129 47 164 13 197 -24"></path>
+<circle class="cardOrbitDot" cx="85" cy="64" r="2.5"></circle>
+<path class="cardOrbitFine" d="M -29 109 C 49 127 126 83 175 62 C 219 42 254 12 285 -17"></path>
+<path class="cardOrbitDotted" d="M -30 135 C 35 131 111 143 172 164 C 200 174 224 190 251 213"></path>
+</svg>
+<svg aria-hidden="true" class="glassCardOrbit glassCardOrbit--bottom" focusable="false" viewbox="0 0 320 230">
+<path class="cardOrbitEmphasis" d="M 139 250 C 160 198 197 157 237 139 C 274 121 308 112 352 116"></path>
+<circle class="cardOrbitDot" cx="237" cy="139" r="2.5"></circle>
+<path class="cardOrbitFine" d="M 58 251 C 132 183 212 131 354 83"></path>
+<path class="cardOrbitDotted" d="M 7 248 C 99 151 221 98 355 41"></path>
+</svg>
+<div class="skillsBlockHeading">
+<h3 id="toolsHeading">활용 도구</h3>
+<span aria-hidden="true"></span>
+</div>
+<div class="vmToolsTop"><div class="toolsCategory vmOfficeCategory"><h4>업무</h4><ul class="toolsIconGrid"><li class="toolsIconItem"><span aria-hidden="true" class="toolsIcon vmToolMark vmSabang">사방넷</span><span>사방넷</span></li><li class="toolsIconItem"><span aria-hidden="true" class="toolsIcon vmToolMark vmExcel">X</span><span>Excel</span></li><li class="toolsIconItem"><span aria-hidden="true" class="toolsIcon vmToolMark vmHangul">한</span><span>한글</span></li><li class="toolsIconItem"><span aria-hidden="true" class="toolsIcon vmToolMark vmPpt">P</span><span>PowerPoint</span></li></ul></div></div><div class="toolsCategory">
+<h4>디자인</h4>
+<ul class="toolsIconGrid">
+<li class="toolsIconItem">
+<span class="toolsIcon"><span aria-hidden="true" class="toolsIconFallback">Ps</span><img alt="" loading="lazy" onerror="this.hidden = true" onload="this.previousElementSibling.hidden = true" src="img/skill_icon_ps.png"/></span><span>Photoshop</span>
+</li>
+<li class="toolsIconItem">
+<span class="toolsIcon"><span aria-hidden="true" class="toolsIconFallback">Ai</span><img alt="" loading="lazy" onerror="this.hidden = true" onload="this.previousElementSibling.hidden = true" src="img/skill_icon_ai.png"/></span><span>Illustrator</span>
+</li>
+<li class="toolsIconItem">
+<span class="toolsIcon"><span aria-hidden="true" class="toolsIconFallback">Fg</span><img alt="" loading="lazy" onerror="this.hidden = true" onload="this.previousElementSibling.hidden = true" src="img/skill_icon_figma.png"/></span><span>Figma</span>
+</li>
+<li class="toolsIconItem">
+<span class="toolsIcon"><span aria-hidden="true" class="toolsIconFallback">Pr</span><img alt="" loading="lazy" onerror="this.hidden = true" onload="this.previousElementSibling.hidden = true" src="img/skill_icon_pr.png"/></span><span>Premiere Pro</span>
+</li>
+</ul>
+</div>
+<div class="toolsCategory vmPublishing">
+<h4><button aria-controls="publishingIcons" aria-expanded="false" class="vmPublishingToggle" type="button">웹 퍼블리싱 <span aria-hidden="true" class="vmPlus"></span></button></h4>
+<div class="vmPublishingPanel" hidden="" id="publishingIcons" inert=""><ul class="toolsIconGrid">
+<li class="toolsIconItem">
+<span class="toolsIcon"><span aria-hidden="true" class="toolsIconFallback">H5</span><img alt="" loading="lazy" onerror="this.hidden = true" onload="this.previousElementSibling.hidden = true" src="img/skill_icon_html.png"/></span><span>HTML</span>
+</li>
+<li class="toolsIconItem">
+<span class="toolsIcon"><span aria-hidden="true" class="toolsIconFallback">C3</span><img alt="" loading="lazy" onerror="this.hidden = true" onload="this.previousElementSibling.hidden = true" src="img/skill_icon_css.png"/></span><span>CSS</span>
+</li>
+<li class="toolsIconItem">
+<span class="toolsIcon"><span aria-hidden="true" class="toolsIconFallback">JS</span><img alt="" loading="lazy" onerror="this.hidden = true" onload="this.previousElementSibling.hidden = true" src="img/skill_icon_js.png"/></span><span>JavaScript</span>
+</li>
+<li class="toolsIconItem">
+<span class="toolsIcon"><span aria-hidden="true" class="toolsIconFallback">jQ</span><img alt="" loading="lazy" onerror="this.hidden = true" onload="this.previousElementSibling.hidden = true" src="img/skill_icon_jq.png"/></span><span>jQuery</span>
+</li>
+<li class="toolsIconItem">
+<span class="toolsIcon"><span aria-hidden="true" class="toolsIconFallback">Gs</span><img alt="" loading="lazy" onerror="this.hidden = true" onload="this.previousElementSibling.hidden = true" src="img/skill_icon_gsap.png"/></span><span>GSAP</span>
+</li>
+<li class="toolsIconItem">
+<span class="toolsIcon"><span aria-hidden="true" class="toolsIconFallback">GH</span><img alt="" loading="lazy" onerror="this.hidden = true" onload="this.previousElementSibling.hidden = true" src="img/skill_icon_github.png"/></span><span>GitHub</span>
+</li>
+</ul></div>
+</div>
+</article>
+</div>
+<div aria-labelledby="channelsHeading" class="vmCommerceChannels">
+<div class="skillsBlockHeading vmChannelsHeading"><h3 id="channelsHeading">판매채널</h3><span aria-hidden="true"></span><button aria-label="판매채널 흐름 일시 정지" aria-pressed="false" class="vmChannelPause" type="button">Ⅱ</button></div>
+<div aria-label="판매채널 목록" class="vmChannelViewport" tabindex="0"><div class="vmChannelTrack"><ul class="vmChannelGroup"><li class="vmChannelItem"><img alt="G마켓" class="vmChannelLogo" decoding="async" src="img/channels/gmarket.svg"/></li><li class="vmChannelItem"><img alt="옥션" class="vmChannelLogo" decoding="async" src="img/channels/auction.png"/></li><li class="vmChannelItem"><img alt="11번가" class="vmChannelLogo" decoding="async" src="img/channels/11st.svg"/></li><li class="vmChannelItem"><img alt="쿠팡(로켓)" class="vmChannelLogo" decoding="async" src="img/channels/coupang.svg"/></li><li class="vmChannelItem"><span class="vmSmartstoreLogo"><img alt="" class="vmChannelLogo" decoding="async" src="img/channels/smartstore.svg"/><span>스마트스토어</span></span></li><li class="vmChannelItem"><img alt="오늘의집" class="vmChannelLogo" decoding="async" src="img/channels/ohouse.png"/></li><li class="vmChannelItem"><img alt="와디즈" class="vmChannelLogo" decoding="async" src="img/channels/wadiz.png"/></li><li class="vmChannelItem"><img alt="카카오톡스토어" class="vmChannelLogo" decoding="async" src="img/channels/kakaostore.png"/></li><li class="vmChannelItem"><img alt="롯데ON" class="vmChannelLogo" decoding="async" src="img/channels/lotteon.svg"/></li><li class="vmChannelItem"><img alt="SSG.COM" class="vmChannelLogo" decoding="async" src="img/channels/ssg.png"/></li></ul><ul aria-hidden="true" class="vmChannelGroup"><li class="vmChannelItem"><img alt="G마켓" class="vmChannelLogo" decoding="async" src="img/channels/gmarket.svg"/></li><li class="vmChannelItem"><img alt="옥션" class="vmChannelLogo" decoding="async" src="img/channels/auction.png"/></li><li class="vmChannelItem"><img alt="11번가" class="vmChannelLogo" decoding="async" src="img/channels/11st.svg"/></li><li class="vmChannelItem"><img alt="쿠팡(로켓)" class="vmChannelLogo" decoding="async" src="img/channels/coupang.svg"/></li><li class="vmChannelItem"><span class="vmSmartstoreLogo"><img alt="" class="vmChannelLogo" decoding="async" src="img/channels/smartstore.svg"/><span>스마트스토어</span></span></li><li class="vmChannelItem"><img alt="오늘의집" class="vmChannelLogo" decoding="async" src="img/channels/ohouse.png"/></li><li class="vmChannelItem"><img alt="와디즈" class="vmChannelLogo" decoding="async" src="img/channels/wadiz.png"/></li><li class="vmChannelItem"><img alt="카카오톡스토어" class="vmChannelLogo" decoding="async" src="img/channels/kakaostore.png"/></li><li class="vmChannelItem"><img alt="롯데ON" class="vmChannelLogo" decoding="async" src="img/channels/lotteon.svg"/></li><li class="vmChannelItem"><img alt="SSG.COM" class="vmChannelLogo" decoding="async" src="img/channels/ssg.png"/></li></ul></div></div>
+</div>
+<div aria-labelledby="workflowHeading" class="skillsWorkflow">
+<div class="skillsBlockHeading">
+<h3 id="workflowHeading">업무 프로세스</h3>
+<span aria-hidden="true"></span>
+</div>
+<ol class="workflowList">
+<li>
+<span aria-hidden="true" class="workflowNum">01</span>
+<div>
+<h4>시장 탐색</h4>
+<p>시장과 고객을 분석해 상품의 가능성을 발견합니다.</p>
+</div>
+</li>
+<li>
+<span aria-hidden="true" class="workflowNum">02</span>
+<div>
+<h4>기획 · 출시</h4>
+<p>사양·원가·가격·콘텐츠를 설계하고 시장에 출시합니다.</p>
+</div>
+</li>
+<li>
+<span aria-hidden="true" class="workflowNum">03</span>
+<div>
+<h4>판매 · 개선</h4>
+<p>채널별 판매 전략을 실행하고 고객 반응을 다음 기획에 반영합니다.</p>
+</div>
+</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<!-- EXPERIENCE -->
+<section aria-labelledby="experienceTitle" class="experienceSection" id="experience">
+<div class="inner">
+<div class="sectionTitle">
+<h2 id="experienceTitle">EXPERIENCE</h2>
+</div>
+<div class="content experienceLayout">
+<div aria-labelledby="careerHeading" class="careerColumn">
+<h3 class="experienceBlockTitle" id="careerHeading">경력</h3>
+<div aria-label="경력 타임라인" class="careerScroll" role="region" tabindex="0"><div class="careerTimeline" data-career-timeline="">
+<div aria-hidden="true" class="careerTimelineTrack">
+<span class="careerTimelineBase"></span>
+<span class="careerTimelineFill"></span>
+</div>
+<ol class="careerList">
+<li class="careerItem">
+<span aria-hidden="true" class="careerNode"></span>
+<div class="careerItemText">
+<span class="careerPeriod">2018.02 ~ 2019.11</span>
+<h4>(주)콜럼버스코리아 MD팀장</h4>
+<p class="careerRole">다채널 운영 · 영업 협상 · 운영 총괄</p>
+<p class="careerDescription">상품 등록, CPC·리스팅 광고, 행사 제안·수수료 협상, 주문·재고·입출고·CS를 관리했습니다. 쿠팡 로켓배송 입점 제안부터 출고 포장까지 담당하고 중국 현지 제조사 미팅에 참여했습니다.</p>
+</div>
+</li>
+<li class="careerItem">
+<span aria-hidden="true" class="careerNode"></span>
+<div class="careerItemText">
+<span class="careerPeriod">2019.11 ~ 2021.08</span>
+<h4>(주)CTR MD파트장</h4>
+<p class="careerRole">G마켓 · 옥션 · 쿠팡 전담</p>
+<p class="careerDescription">자몽나라의 주요 매출 채널 3개를 전담했습니다. 구매팀과 신규 상품의 시장성·판매가·행사가를 검토하고 마케팅팀과 상세페이지를 기획했습니다. 판매 부진 상품의 집중 프로모션을 채널 담당자에게 제안하고 운영했습니다.</p>
+</div>
+</li>
+<li class="careerItem">
+<span aria-hidden="true" class="careerNode"></span>
+<div class="careerItemText">
+<span class="careerPeriod">2019년 여름경 ~ 현재 · 사업 운영 활동</span>
+<h4>OFION (구 ONAIRE) 공동 창업</h4>
+<p class="careerRole">상품 개발 · OEM · 브랜드 운영</p>
+<p class="careerDescription">개인사업으로 시작해 2021.08 법인을 설립했습니다. 소재·규격·기능 결정, 제조사 선정 및 원가 협상, 인증, 와디즈 펀딩 3회, 판매채널·물류·계약 업무를 담당했습니다. 현재는 대표직이 아닌 브랜드 운영 실무를 담당하고 있습니다.</p>
+</div>
+</li>
+</ol>
+</div><p class="vmCareerNote">※ ONAIRE 초기 사업은 타사 재직 기간과 병행했으며, 공식 재직 기간과 구분합니다.</p><div aria-hidden="true" class="careerScrollTail"></div></div>
+</div>
+<div class="experienceSide">
+<article aria-labelledby="educationHeading" class="experienceCard educationCard glassOrbitCard">
+<svg aria-hidden="true" class="glassCardOrbit glassCardOrbit--top" focusable="false" viewbox="0 0 300 180">
+<path class="cardOrbitEmphasis" d="M -32 63 C 3 76 45 80 85 64 C 129 47 164 13 197 -24"></path>
+<circle class="cardOrbitDot" cx="85" cy="64" r="2.5"></circle>
+<path class="cardOrbitFine" d="M -29 109 C 49 127 126 83 175 62 C 219 42 254 12 285 -17"></path>
+<path class="cardOrbitDotted" d="M -30 135 C 35 131 111 143 172 164 C 200 174 224 190 251 213"></path>
+</svg>
+<svg aria-hidden="true" class="glassCardOrbit glassCardOrbit--bottom" focusable="false" viewbox="0 0 320 230">
+<path class="cardOrbitEmphasis" d="M 139 250 C 160 198 197 157 237 139 C 274 121 308 112 352 116"></path>
+<circle class="cardOrbitDot" cx="237" cy="139" r="2.5"></circle>
+<path class="cardOrbitFine" d="M 58 251 C 132 183 212 131 354 83"></path>
+<path class="cardOrbitDotted" d="M 7 248 C 99 151 221 98 355 41"></path>
+</svg>
+<div class="experienceCardHeader">
+<h3 class="experienceBlockTitle" id="educationHeading">
+학력 및 교육
+                  </h3>
+<span aria-hidden="true" class="experienceCardAccent"></span>
+</div>
+<ul class="experienceInfoList">
+<li>
+<span class="experienceMeta">2025.12</span>
+<h4>MBC아카데미 수료</h4>
+<p>
+                      [생성형 AI를 활용한 영상 웹퍼블리셔&amp;프론트엔드(React)
+                      개발자 양성] 과정 수료. <br/>HTML · CSS · JavaScript,
+                      GSAP, Figma 및 디자인 툴을 중심으로 학습했습니다.
+                    </p>
+</li>
+<li class="is-secondary">
+<span class="experienceMeta">2017.02</span>
+<h4>서울디지털대학교 실용음악과 졸업</h4>
+</li>
+<li class="is-secondary">
+<span class="experienceMeta">2015.02</span>
+<h4>인천재능대 실용음악과 졸업</h4>
+</li>
+<li class="is-secondary">
+<span class="experienceMeta">2007.02</span>
+<h4>부산 광명고등학교 졸업</h4>
+</li>
+</ul>
+</article>
+<article aria-labelledby="licenceHeading" class="experienceCard licenceCard glassOrbitCard">
+<svg aria-hidden="true" class="glassCardOrbit glassCardOrbit--top" focusable="false" viewbox="0 0 300 180">
+<path class="cardOrbitEmphasis" d="M -32 63 C 3 76 45 80 85 64 C 129 47 164 13 197 -24"></path>
+<circle class="cardOrbitDot" cx="85" cy="64" r="2.5"></circle>
+<path class="cardOrbitFine" d="M -29 109 C 49 127 126 83 175 62 C 219 42 254 12 285 -17"></path>
+<path class="cardOrbitDotted" d="M -30 135 C 35 131 111 143 172 164 C 200 174 224 190 251 213"></path>
+</svg>
+<svg aria-hidden="true" class="glassCardOrbit glassCardOrbit--bottom" focusable="false" viewbox="0 0 320 230">
+<path class="cardOrbitEmphasis" d="M 139 250 C 160 198 197 157 237 139 C 274 121 308 112 352 116"></path>
+<circle class="cardOrbitDot" cx="237" cy="139" r="2.5"></circle>
+<path class="cardOrbitFine" d="M 58 251 C 132 183 212 131 354 83"></path>
+<path class="cardOrbitDotted" d="M 7 248 C 99 151 221 98 355 41"></path>
+</svg>
+<div class="experienceCardHeader">
+<h3 class="experienceBlockTitle" id="licenceHeading">
+자격증
+                  </h3>
+<span aria-hidden="true" class="experienceCardAccent"></span>
+</div>
+<ul class="experienceInfoList experienceLicenceList">
+<li class="is-secondary">
+<span>웹디자인개발기능사</span><time>2025.12</time>
+</li>
+<li class="is-secondary">
+<span>GTQ Photoshop 1급</span><time>2025.06</time>
+</li>
+<li class="is-secondary">
+<span>전산응용기계제도기능사</span><time>2024.07</time>
+</li>
+<li class="is-secondary">
+<span>워드프로세스 1급</span><time>2018.01</time>
+</li>
+</ul>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- WORKS -->
+
+<!-- CONTACT -->
+<section aria-labelledby="contactTitle" class="contactSection" id="contact">
+<div aria-hidden="true" class="contactRainbow">
+<svg focusable="false" preserveaspectratio="xMidYMid meet" viewbox="0 0 1050 800">
+<defs>
+<filter height="220%" id="contactQuarterBloom" width="220%" x="-60%" y="-60%">
+<fegaussianblur stddeviation="30"></fegaussianblur>
+</filter>
+<filter height="160%" id="contactQuarterDiffuse" width="160%" x="-30%" y="-30%">
+<fegaussianblur stddeviation="20"></fegaussianblur>
+</filter>
+</defs>
+<g class="contactRainbowBloom" fill="none" filter="url(#contactQuarterBloom)" stroke-linecap="round">
+<path d="M 110 875 C 180 564 411 370 711 326 C 879 302 1055 337 1233 393" stroke="#f2a8ce" stroke-width="210"></path>
+<path d="M 204 912 C 263 641 455 433 753 385 C 928 360 1089 400 1271 464" stroke="#b9ccf0" stroke-width="190"></path>
+</g>
+<g class="contactRainbowBody" fill="none" filter="url(#contactQuarterDiffuse)" stroke-linecap="round" stroke-width="53">
+<path d="M 111 878 C 182 565 414 369 714 329 C 881 304 1056 337 1235 392" stroke="#eeb0d4"></path>
+<path d="M 131 887 C 201 581 432 385 731 346 C 896 323 1072 359 1253 413" stroke="#f7b9c5"></path>
+<path d="M 151 895 C 220 599 450 402 747 363 C 911 343 1086 378 1269 432" stroke="#fbe0b7"></path>
+<path d="M 171 903 C 240 616 468 421 764 382 C 927 363 1102 397 1286 452" stroke="#d5e8d0"></path>
+<path d="M 192 911 C 258 635 484 438 780 400 C 943 381 1119 417 1303 472" stroke="#b4dcf0"></path>
+<path d="M 212 919 C 277 652 500 456 797 419 C 960 401 1134 437 1322 492" stroke="#cbbdea"></path>
+</g>
+</svg>
+</div>
+<div aria-hidden="true" class="contactClouds">
+<img alt="" decoding="async" height="351" loading="lazy" src="img/contact-clouds.png" width="1800"/>
+</div>
+<div class="inner">
+<div class="sectionTitle">
+<h2 id="contactTitle">CONTACT</h2>
+</div>
+<div class="content contactLayout">
+<div class="contactCard glassOrbitCard">
+<svg aria-hidden="true" class="glassCardOrbit glassCardOrbit--top" focusable="false" viewbox="0 0 300 180">
+<path class="cardOrbitEmphasis" d="M -32 63 C 3 76 45 80 85 64 C 129 47 164 13 197 -24"></path>
+<circle class="cardOrbitDot" cx="85" cy="64" r="2.5"></circle>
+<path class="cardOrbitFine" d="M -29 109 C 49 127 126 83 175 62 C 219 42 254 12 285 -17"></path>
+<path class="cardOrbitDotted" d="M -30 135 C 35 131 111 143 172 164 C 200 174 224 190 251 213"></path>
+</svg>
+<svg aria-hidden="true" class="glassCardOrbit glassCardOrbit--bottom" focusable="false" viewbox="0 0 320 230">
+<path class="cardOrbitEmphasis" d="M 139 250 C 160 198 197 157 237 139 C 274 121 308 112 352 116"></path>
+<circle class="cardOrbitDot" cx="237" cy="139" r="2.5"></circle>
+<path class="cardOrbitFine" d="M 58 251 C 132 183 212 131 354 83"></path>
+<path class="cardOrbitDotted" d="M 7 248 C 99 151 221 98 355 41"></path>
+</svg>
+<div class="contactCardHead">
+<h3>Get in Touch</h3>
+<p>
+                  포트폴리오를 끝까지 봐주셔서 감사합니다.<br/>
+                  궁금한 점이나 제안, 함께할 기회가 있다면 언제든 편하게 메시지
+                  남겨주세요.<br/>
+                  확인 후 성실히 답변드리겠습니다.
+                </p>
+</div>
+<form action="https://formspree.io/f/mlgvozok" class="contactForm" method="POST">
+<fieldset>
+
+<div class="contactFormField">
+<label for="contactName">이름</label>
+<input autocomplete="name" id="contactName" maxlength="100" name="name" placeholder="이름을 입력해 주세요" required="" type="text"/>
+</div>
+<div class="contactFormField">
+<label for="contactEmail">이메일</label>
+<input autocomplete="email" id="contactEmail" maxlength="254" name="email" placeholder="답변받을 이메일 주소" required="" type="email"/>
+</div>
+<div class="contactFormField">
+<label for="contactMessage">메시지</label>
+<textarea id="contactMessage" maxlength="5000" name="message" placeholder="메시지를 남겨 주세요" required="" rows="5"></textarea>
+</div>
+<button class="contactSubmit" type="submit">SUBMIT <span aria-hidden="true">↗</span>
+</button>
+<p aria-live="polite" class="contactFormStatus" role="status"></p>
+</fieldset>
+</form>
+</div>
+<div aria-label="Thank you. I'm ready." class="contactOutro">
+<span aria-hidden="true" class="contactThanks">THANK YOU</span>
+<div aria-hidden="true" class="contactReady">
+<span>I'm</span><strong>READY.</strong>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<button aria-label="페이지 맨 위로 이동" class="backToTop" title="맨 위로 이동" type="button">
+<svg aria-hidden="true" focusable="false" viewbox="0 0 64 64">
+<circle class="backToTopOrbit backToTopOrbit--outer" cx="32" cy="32" r="25"></circle>
+<circle class="backToTopOrbit backToTopOrbit--inner" cx="32" cy="32" r="20"></circle>
+<g class="backToTopSatellite"><circle cx="32" cy="7" r="2.35"></circle></g>
+<path class="backToTopArrow" d="M32 45V21M22.5 30.5 32 21l9.5 9.5"></path>
+</svg>
+</button>
+<!-- FOOTER -->
+<footer class="siteFooter">
+<div class="inner">
+<span>© 2026 JO JAESANG PORTFOLIO</span>
+</div>
+</footer>
+</body>
+</html>
