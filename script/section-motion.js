@@ -441,7 +441,7 @@ const works = document.getElementById("works");
       }
       if(index===0) sequence.timeScale(1.45);
       const play = () => {
-        if(index===0 && desktopWorks.matches && !works.classList.contains("is-overview-dark")) return;
+        if(desktopWorks.matches && !works.classList.contains("is-overview-dark")) return;
         sequence.play();
       };
       ScrollTrigger.create({id:`works-chapter-${index+1}`,trigger:chapter,start:"top 80%",onEnter:play,onEnterBack:play});
@@ -476,6 +476,10 @@ const works = document.getElementById("works");
       gsap.set(eclipse,{autoAlpha:0});
       gsap.set(first,{opacity:1});
       first.inert = false;
+      // On tall displays the next chapter can already be inside the viewport.
+      if (desktopWorks.matches) chapterItems.slice(1).forEach((chapter, i) => {
+        if (chapter.getBoundingClientRect().top < innerHeight * .8 && chapter.getBoundingClientRect().bottom > 0) chapterSequences[i+1]?.play();
+      });
       window.dispatchEvent(new Event("portfolio:works-revealed"));
       const fn=callback; callback=null; fn?.();
     };

@@ -660,6 +660,12 @@ function completeIntro() {
     element.removeAttribute("aria-hidden");
     element.style.pointerEvents = "auto";
   });
+  startCue.inert = false;
+  startCue.removeAttribute("aria-hidden");
+  startCue.setAttribute("aria-label", "프로필 보기");
+  startCue.querySelector(".cueTouch").textContent = "ABOUT ME";
+  gsap.set(startCue, { autoAlpha: 1, y: 0 });
+  startCueMotion();
   introStatus.textContent =
     "인트로가 완성되었습니다. 이커머스 MD 조재상의 소개입니다.";
   if (startedByKeyboard) introTitle.focus({ preventScroll: true });
@@ -1248,6 +1254,8 @@ function initializeIntro({ resetScroll = false } = {}) {
   });
   startCue.inert = false;
   startCue.removeAttribute("aria-hidden");
+  startCue.setAttribute("aria-label", "인트로 시작");
+  startCue.querySelector(".cueTouch").textContent = "TAP TO CONNECT";
 
   
   gsap.set(logoWrap, { clearProps: "left,top,width" });
@@ -1460,7 +1468,11 @@ closeHeaderMenu();
 
 
 // INTERACTIONS
-startCue.addEventListener("click", (event) => startIntro(event.detail === 0));
+startCue.addEventListener("click", (event) => {
+  if (introState !== "ready") { startIntro(event.detail === 0); return; }
+  if (window.__portfolioFullPage?.goTo("about")) return;
+  document.getElementById("about")?.scrollIntoView({ behavior: reducedMotion.matches ? "instant" : "smooth", block: "start" });
+});
 intro.addEventListener("click", (event) => {
   if (touchLayout.matches && !event.target.closest("button, a")) startIntro();
 });
@@ -1518,6 +1530,7 @@ reducedMotion.addEventListener("change", () => {
     startIdleOuterOrbit();
     startCueMotion();
   } else if (introState === "ready") {
+    startCueMotion();
     startOrbit();
   }
   syncCarousel();
