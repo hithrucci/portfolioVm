@@ -3284,3 +3284,145 @@ main { position: relative; }
   #works.is-works-motion:not(.is-overview-dark) .worksChapter:not(:first-child) { visibility:hidden; }
   #works .worksChapter:not(:first-child) { scroll-margin-top:calc(var(--header-height) + 24px); }
 }
+
+/* Rev.05 — large desktop viewports only. No transforms/zoom on layout containers.
+   1920 -> 1.00, 2560 -> 1.13, 3840 -> 1.40. Short screens cap the vertical scale. */
+@media (min-width: 1921px) and (min-height: 900px) {
+  :root {
+    --vm-wide-unit: clamp(1px, calc(.6px + .0208333333vw), 1.4px);
+    --vm-wide-size: clamp(1px, min(calc(.6px + .0208333333vw), calc(.6px + .037037037vh)), 1.4px);
+    --vm-wide-max: calc(1476 * var(--vm-wide-unit));
+    --vm-wide-title: calc(100 * var(--vm-wide-size));
+    --vm-wide-title-gap: calc(32 * var(--vm-wide-size));
+    --vm-wide-top: calc(22 * var(--vm-wide-size));
+    --header-height: calc(80 * var(--vm-wide-size));
+  }
+  .siteHeader > .inner, .siteHeader::after, #hero .intro > .inner,
+  main > section:not(#hero) > .inner, #about.aboutSection > .inner,
+  #works .worksRevealStage > .worksGallery, #works .worksChapters,
+  .siteFooter > .inner { max-width: var(--vm-wide-max); }
+  .siteHeader .brand { font-size: calc(13 * var(--vm-wide-size)); }
+  .siteHeader .brandDot { font-size: calc(20 * var(--vm-wide-size)); }
+  .siteHeader .gnb { font-size: calc(11 * var(--vm-wide-size)); gap: calc(35 * var(--vm-wide-size)); }
+  .sectionTitle { margin-bottom: var(--vm-wide-title-gap); }
+  .sectionTitle h2 { font-size: var(--vm-wide-title); }
+  .sectionTitle h2::after { width: calc(18 * var(--vm-wide-size)); height: calc(18 * var(--vm-wide-size)); margin-left: calc(9 * var(--vm-wide-size)); }
+  #hero .logoWrap { width: calc(400 * var(--vm-wide-size)); }
+  #hero .titleTop { font-size: calc(70 * var(--vm-wide-size)); }
+  #hero .carousel { font-size: calc(92 * var(--vm-wide-size)); }
+  #hero .description { font-size: calc(16 * var(--vm-wide-size)); }
+  #hero .carouselControls { margin: calc(5 * var(--vm-wide-size)) 0 calc(26 * var(--vm-wide-size)); }
+  .introQuickLinks { gap: calc(10 * var(--vm-wide-size)); margin-top: calc(24 * var(--vm-wide-size)); }
+  .introQuickLinks a { font-size: calc(13 * var(--vm-wide-size)); padding: calc(10 * var(--vm-wide-size)) calc(17 * var(--vm-wide-size)); }
+  #hero .introBottom .signature { font-size: calc(7 * var(--vm-wide-size)); }
+  #hero .cueLabel { font-size: calc(10 * var(--vm-wide-size)); }
+  #hero .mouseIcon { width: calc(30 * var(--vm-wide-size)); height: calc(47 * var(--vm-wide-size)); }
+  #hero .mouseIcon > span { left: 50%; margin-left: -1.5px; }
+  #about .content.aboutLayout { column-gap: calc(76 * var(--vm-wide-size)); align-items: center; }
+  #about .aboutPortraitScene { max-width: calc(590 * var(--vm-wide-size)); height: calc(350 * var(--vm-wide-size)); }
+  #about .aboutPortraitCircle { width: min(62%, calc(315 * var(--vm-wide-size))); }
+  #about .aboutPlanetHalo { width: min(82%, calc(375 * var(--vm-wide-size))); }
+  #about .aboutProfile { margin-top: calc(12 * var(--vm-wide-size)); padding: calc(22 * var(--vm-wide-size)); gap: calc(37 * var(--vm-wide-size)); }
+  #about .aboutProfileTitle h4 { font-size: calc(29 * var(--vm-wide-size)); }
+  #about .aboutProfileItem { font-size: calc(17 * var(--vm-wide-size)); grid-template-columns: minmax(calc(115 * var(--vm-wide-size)),34%) minmax(0,1fr); }
+  #about .aboutProfileInfo { row-gap: calc(12 * var(--vm-wide-size)); }
+  #about .aboutProfileItem dt svg { width: calc(21 * var(--vm-wide-size)); height: calc(21 * var(--vm-wide-size)); flex-basis: calc(21 * var(--vm-wide-size)); }
+  #about .aboutLead h3 { font-size: calc(42 * var(--vm-wide-size)); }
+  #about .aboutLead p { font-size: calc(31 * var(--vm-wide-size)); margin-top: calc(8 * var(--vm-wide-size)); }
+  #about .aboutRule { margin: calc(25 * var(--vm-wide-size)) 0; }
+  #about .aboutDescription { font-size: calc(16 * var(--vm-wide-size)); max-width: calc(740 * var(--vm-wide-size)); gap: calc(10 * var(--vm-wide-size)); }
+  .vmAboutFacts { gap: calc(14 * var(--vm-wide-size)); margin-top: calc(28 * var(--vm-wide-size)); }
+  .vmAboutFact { gap: calc(5 * var(--vm-wide-size)); padding: calc(18 * var(--vm-wide-size)); }
+  .vmAboutFact strong { font-size: calc(42 * var(--vm-wide-size)); }
+  .vmFactLabel { font-size: calc(17 * var(--vm-wide-size)); }
+  .vmFactDescription { font-size: calc(15 * var(--vm-wide-size)); }
+  #skills .skillsOverview { gap: calc(58 * var(--vm-wide-size)); }
+  #skills .skillsBlockHeading { gap: calc(6 * var(--vm-wide-size)); margin-bottom: calc(12 * var(--vm-wide-size)); }
+  #skills .skillsBlockHeading h3 { font-size: calc(27 * var(--vm-wide-size)); }
+  #skills .skillsCapabilityList { gap: calc(18 * var(--vm-wide-size)); }
+  #skills .skillsCapabilityList li { font-size: calc(19 * var(--vm-wide-size)); padding-left: calc(24 * var(--vm-wide-size)); }
+  #skills .skillsTools { padding: calc(24 * var(--vm-wide-size)); }
+  #skills .toolsCategory h4 { font-size: calc(13 * var(--vm-wide-size)); margin-bottom: calc(6 * var(--vm-wide-size)); }
+  #skills .toolsIconGrid { row-gap: calc(14 * var(--vm-wide-size)); }
+  #skills .toolsIconItem { font-size: calc(11 * var(--vm-wide-size)); gap: calc(4 * var(--vm-wide-size)); }
+  #skills .toolsIcon { width: calc(47 * var(--vm-wide-size)); height: calc(47 * var(--vm-wide-size)); }
+  #skills .toolsIcon img { padding: calc(5 * var(--vm-wide-size)); }
+  #skills .vmToolMark { font-size: calc(17 * var(--vm-wide-size)); }
+  #skills .vmSabang { font-size: calc(10 * var(--vm-wide-size)); }
+  #skills .toolsCategory + .toolsCategory, #skills .vmToolsTop + .toolsCategory { margin-top: calc(8 * var(--vm-wide-size)); padding-top: calc(8 * var(--vm-wide-size)); }
+  #skills .vmPublishing h4 { margin-bottom: 0; }
+  #skills .vmPublishingToggle { min-height: calc(28 * var(--vm-wide-size)); }
+  #skills .vmCommerceChannels, #skills .skillsWorkflow { margin-top: calc(22 * var(--vm-wide-size)); padding-top: calc(10 * var(--vm-wide-size)); }
+  #skills .vmChannelItem { height: calc(62 * var(--vm-wide-size)); }
+  #skills .vmSmartstoreLogo { font-size: calc(14 * var(--vm-wide-size)); }
+  #skills .vmSmartstoreLogo .vmChannelLogo { flex-basis: calc(28 * var(--vm-wide-size)); width: calc(28 * var(--vm-wide-size)); height: calc(28 * var(--vm-wide-size)); max-width: calc(28 * var(--vm-wide-size)); }
+  #skills .workflowNum { font-size: calc(34 * var(--vm-wide-size)); }
+  #skills .workflowList h4 { font-size: calc(19 * var(--vm-wide-size)); }
+  #skills .workflowList p { font-size: calc(14 * var(--vm-wide-size)); }
+  #experience .experienceLayout { gap: calc(70 * var(--vm-wide-size)); }
+  #experience .experienceBlockTitle { font-size: calc(29 * var(--vm-wide-size)); }
+  #experience .careerItem h4 { font-size: calc(32 * var(--vm-wide-size)); }
+  #experience .careerPeriod, #experience .careerDescription { font-size: calc(16 * var(--vm-wide-size)); }
+  #experience .careerRole, #experience .experienceLicenceList li { font-size: calc(17 * var(--vm-wide-size)); }
+  #experience .careerItem:not(:last-child) { padding-bottom: calc(76 * var(--vm-wide-size)); }
+  #experience .experienceCard { padding: calc(26 * var(--vm-wide-size)); }
+  #experience .experienceSide { gap: calc(24 * var(--vm-wide-size)); }
+  #experience .experienceCardHeader { margin-bottom: calc(10 * var(--vm-wide-size)); }
+  #experience .experienceInfoList li { padding-block: calc(8 * var(--vm-wide-size)); }
+  #experience .experienceInfoList li:last-child { padding-bottom: 0; }
+  #experience .experienceMeta { font-size: calc(13 * var(--vm-wide-size)); }
+  #experience .experienceInfoList h4 { font-size: calc(19 * var(--vm-wide-size)); }
+  #experience .experienceInfoList p { font-size: calc(15 * var(--vm-wide-size)); }
+  #experience .experienceLicenceList time, #experience .vmCareerNote { font-size: calc(12 * var(--vm-wide-size)); }
+  #contact .sectionTitle { margin-bottom: calc(25 * var(--vm-wide-size)); }
+  #contact .sectionTitle h2 { font-size: calc(96 * var(--vm-wide-size)); }
+  #contact .contactLayout { gap: calc(85 * var(--vm-wide-size)); }
+  #contact .contactCard { max-width: calc(650 * var(--vm-wide-size)); padding: calc(27 * var(--vm-wide-size)); }
+  #contact .contactCardHead h3 { font-size: calc(29 * var(--vm-wide-size)); }
+  #contact .contactCardHead p, #contact .contactFormField label { font-size: calc(15 * var(--vm-wide-size)); }
+  #contact .contactForm { margin-top: calc(20 * var(--vm-wide-size)); }
+  #contact .contactForm fieldset { gap: calc(12 * var(--vm-wide-size)); }
+  #contact .contactFormField input { height: calc(43 * var(--vm-wide-size)); }
+  #contact .contactFormField textarea { height: calc(116 * var(--vm-wide-size)); }
+  #contact .contactFormField input, #contact .contactFormField textarea { font-size: calc(14 * var(--vm-wide-size)); }
+  #contact .contactSubmit { min-height: calc(49 * var(--vm-wide-size)); font-size: calc(15 * var(--vm-wide-size)); }
+  #contact .contactThanks { font-size: calc(94 * var(--vm-wide-size)); }
+  #contact .contactReady { font-size: calc(126 * var(--vm-wide-size)); }
+  .siteFooter > .inner { font-size: calc(11 * var(--vm-wide-size)); }
+  #works .worksChapterNumber { font-size: calc(90 * var(--vm-wide-size)); }
+  #works .worksChapterIdentity h3 { font-size: calc(38 * var(--vm-wide-size)); }
+  #works .worksChapterIdentity p { font-size: calc(16 * var(--vm-wide-size)); max-width: calc(570 * var(--vm-wide-size)); }
+  #works .worksChapterCount, #works .worksProjectEyebrow { font-size: calc(12 * var(--vm-wide-size)); }
+  #works .worksProjectVisual { max-height: calc(340 * var(--vm-wide-size)); }
+  #works .worksProjectsGrid { gap: calc(48 * var(--vm-wide-size)); padding-top: calc(30 * var(--vm-wide-size)); }
+  #works .worksProjectCopy { padding-top: calc(28 * var(--vm-wide-size)); }
+  #works .worksProjectCopy h4 { font-size: calc(35 * var(--vm-wide-size)); }
+  #works .worksProjectSummary, #works .worksProjectDetails p { font-size: calc(16 * var(--vm-wide-size)); }
+  #works .worksProjectTags li, #works .worksAction { font-size: calc(12 * var(--vm-wide-size)); }
+  #works .worksProjectDetails summary { font-size: calc(11 * var(--vm-wide-size)); min-height: calc(32 * var(--vm-wide-size)); }
+  #works .worksAction { min-height: calc(40 * var(--vm-wide-size)); padding-inline: calc(17 * var(--vm-wide-size)); }
+  #works .worksChapter + .worksChapter { margin-top: calc(80 * var(--vm-wide-size)); }
+}
+@media (min-width:1921px) and (min-height:900px) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  /* Auto margins center only when content fits; overflow remains reachable from the top. */
+  main > section:is(#about,#skills,#experience) {
+    display: flex; flex-direction: column;
+    padding: calc(var(--header-height) + var(--vm-wide-top)) 0 var(--vm-wide-top);
+  }
+  main > section:is(#about,#skills) > .inner {
+    display: flex; flex-direction: column; flex: 1 1 auto; height: 100%; min-height: 0; max-height: 100%; margin-block: 0;
+  }
+  main > section:is(#about,#skills) > .inner > * { flex: none; }
+  main > section:is(#about,#skills) > .inner > .sectionTitle { margin-top: auto; }
+  main > section:is(#about,#skills) > .inner > .content { margin-bottom: auto; }
+  #experience > .inner { flex: 0 1 auto; height: min(100%, calc(920 * var(--vm-wide-size))); margin-block: auto; }
+  main > section#contact { display: flex; flex-direction: column; padding-block: calc(var(--header-height) + var(--vm-wide-top)) var(--vm-wide-top); }
+  #contact > .inner { margin-block: auto; }
+  /* WORKS remains a continuous document. Reserve exactly the enlarged heading area. */
+  #works .worksRevealStage > .worksGallery { padding-top: calc(var(--header-height) + var(--vm-wide-top)); }
+  #works #works-interactive { padding-top: calc(var(--header-height) + var(--vm-wide-top) + var(--vm-wide-title) * 1.06 + var(--vm-wide-title-gap)); }
+}
+@media (min-width:1921px) and (min-height:900px) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  #about.aboutSection { display: flex; }
+  main > section#experience > .inner { height: min(100%, calc(920 * var(--vm-wide-size))); margin-block: auto; }
+}
